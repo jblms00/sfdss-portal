@@ -1,0 +1,9 @@
+vendor/ezyang/htmlpurifier/
+vendor/maennchen/zipstream-php/
+vendor/markbaker/complex/
+vendor/markbaker/matrix/
+vendor/phpoffice/phpspreadsheet/
+vendor/psr/http-client/
+vendor/psr/http-factory/
+vendor/psr/http-message/
+vendor/psr/simple-cache/
